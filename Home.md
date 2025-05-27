@@ -26,3 +26,6 @@ Heute haben wir das geplante Backend getestet, mussten aber feststellen, dass di
 
 ### 20. Mai 2025
 Beim weiteren Testen der Yahoo Finance API wurden wir vorübergehend gesperrt, da wir zu viele Anfragen in kurzer Zeit gesendet hatten. Nach einiger Wartezeit wurde die Sperre automatisch aufgehoben. Wir haben daraus gelernt, wie wichtig es ist, API-Aufrufe zu begrenzen, und planen nun, ein Request-Limit in den Code einzubauen.
+
+### 27. Mai 2025
+Heute haben wir die API gewechselt da Yahoo noch andere Probleme bereitete. Wir haben auf TwelveData gewechselt und haben noch ein Frontend gemacht bei dem man mit einer Checkbox wechseln kann welche Aktie man sehen will.
